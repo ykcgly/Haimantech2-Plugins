@@ -12600,59 +12600,30 @@ HAIMAN_ADVANCE_DYING:
           material: RAINBOW_GLAZED_TERRACOTTA
           amount: 1
     '7':
-      version: '< 1.21'
       seconds: 1
       input:
         1:
           material_type: mc
           material: CREEPER_HEAD
-          amount: 4
+          amount: 1
       output:
         1:
           material_type: slimefun
           material: HAIMAN_HEAD
           amount: 1
     '8':
-      version: '>= 1.21'
       seconds: 1
       input:
         1:
           material_type: mc
-          material: CREEPER_HEAD
-          amount: 2
+          material: SKELETON_SKULL
+          amount: 1
       output:
         1:
           material_type: slimefun
-          material: HAIMAN_HEAD
+          material: YITOUDAIDAI
           amount: 1
     '9':
-      version: '< 1.21'
-      seconds: 1
-      input:
-        1:
-          material_type: mc
-          material: SKELETON_SKULL
-          amount: 8
-      output:
-        1:
-          material_type: slimefun
-          material: YITOUDAIDAI
-          amount: 1
-    '10':
-      version: '>= 1.21'
-      seconds: 1
-      input:
-        1:
-          material_type: mc
-          material: SKELETON_SKULL
-          amount: 8
-      output:
-        1:
-          material_type: slimefun
-          material: YITOUDAIDAI
-          amount: 2
-    '11':
-      version: '< 1.21'
       seconds: 1
       input:
         1:
@@ -12664,7 +12635,7 @@ HAIMAN_ADVANCE_DYING:
           material_type: slimefun
           material: YH_MC
           amount: 1
-    '12':
+    '11':
       seconds: 1
       input:
         1:
@@ -12676,220 +12647,220 @@ HAIMAN_ADVANCE_DYING:
         1:
           material_type: slimefun
           material: RAINBOW_WOOL_XMAS
+          amount: 1
+    '12':
+      seconds: 1
+      input:
+        1:
+          material_type: slimefun
+          material: RAINBOW_GLASS_XMAS
+          amount: 1
+          noConsume: true
+      output:
+        1:
+          material_type: slimefun
+          material: RAINBOW_GLASS_XMAS
           amount: 1
     '13':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_XMAS
+          material: RAINBOW_GLASS_PANE_XMAS
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_XMAS
+          material: RAINBOW_GLASS_PANE_XMAS
           amount: 1
     '14':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_PANE_XMAS
+          material: RAINBOW_CLAY_XMAS
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_PANE_XMAS
+          material: RAINBOW_CLAY_XMAS
           amount: 1
     '15':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_CLAY_XMAS
+          material: RAINBOW_CONCRETE_XMAS
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_CLAY_XMAS
+          material: RAINBOW_CONCRETE_XMAS
           amount: 1
     '16':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_CONCRETE_XMAS
+          material: RAINBOW_GLAZED_TERRACOTTA_XMAS
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_CONCRETE_XMAS
+          material: RAINBOW_GLAZED_TERRACOTTA_XMAS
           amount: 1
     '17':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_GLAZED_TERRACOTTA_XMAS
+          material: RAINBOW_WOOL_VALENTINE
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_GLAZED_TERRACOTTA_XMAS
+          material: RAINBOW_WOOL_VALENTINE
           amount: 1
     '18':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_WOOL_VALENTINE
+          material: RAINBOW_GLASS_VALENTINE
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_WOOL_VALENTINE
+          material: RAINBOW_GLASS_VALENTINE
           amount: 1
     '19':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_VALENTINE
+          material: RAINBOW_GLASS_PANE_VALENTINE
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_VALENTINE
+          material: RAINBOW_GLASS_PANE_VALENTINE
           amount: 1
     '20':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_PANE_VALENTINE
+          material: RAINBOW_CLAY_VALENTINE
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_PANE_VALENTINE
+          material: RAINBOW_CLAY_VALENTINE
           amount: 1
     '21':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_CLAY_VALENTINE
+          material: RAINBOW_CONCRETE_VALENTINE
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_CLAY_VALENTINE
+          material: RAINBOW_CONCRETE_VALENTINE
           amount: 1
     '22':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_CONCRETE_VALENTINE
+          material: RAINBOW_GLAZED_TERRACOTTA_VALENTINE
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_CONCRETE_VALENTINE
+          material: RAINBOW_GLAZED_TERRACOTTA_VALENTINE
           amount: 1
     '23':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_GLAZED_TERRACOTTA_VALENTINE
+          material: RAINBOW_WOOL_HALLOWEEN
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_GLAZED_TERRACOTTA_VALENTINE
+          material: RAINBOW_WOOL_HALLOWEEN
           amount: 1
     '24':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_WOOL_HALLOWEEN
+          material: RAINBOW_GLASS_HALLOWEEN
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_WOOL_HALLOWEEN
+          material: RAINBOW_GLASS_HALLOWEEN
           amount: 1
     '25':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_HALLOWEEN
+          material: RAINBOW_GLASS_PANE_HALLOWEEN
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_HALLOWEEN
+          material: RAINBOW_GLASS_PANE_HALLOWEEN
           amount: 1
     '26':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_PANE_HALLOWEEN
+          material: RAINBOW_CLAY_HALLOWEEN
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_GLASS_PANE_HALLOWEEN
+          material: RAINBOW_CLAY_HALLOWEEN
           amount: 1
     '27':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_CLAY_HALLOWEEN
+          material: RAINBOW_CONCRETE_HALLOWEEN
           amount: 1
           noConsume: true
       output:
         1:
           material_type: slimefun
-          material: RAINBOW_CLAY_HALLOWEEN
+          material: RAINBOW_CONCRETE_HALLOWEEN
           amount: 1
     '28':
       seconds: 1
       input:
         1:
           material_type: slimefun
-          material: RAINBOW_CONCRETE_HALLOWEEN
-          amount: 1
-          noConsume: true
-      output:
-        1:
-          material_type: slimefun
-          material: RAINBOW_CONCRETE_HALLOWEEN
-          amount: 1
-    '29':
-      seconds: 1
-      input:
-        1:
-          material_type: slimefun
           material: RAINBOW_GLAZED_TERRACOTTA_HALLOWEEN
           amount: 1
           noConsume: true
@@ -12898,7 +12869,7 @@ HAIMAN_ADVANCE_DYING:
           material_type: slimefun
           material: RAINBOW_GLAZED_TERRACOTTA_HALLOWEEN
           amount: 1
-    '30':
+    '39':
       seconds: 1
       input:
         1:
