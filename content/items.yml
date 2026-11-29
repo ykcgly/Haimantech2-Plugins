@@ -1262,7 +1262,7 @@ FKS:
       material_type: mc
       material: OAK_SAPLING
       amount: 64
-HAIMAN:
+HAIMAN_HEAD:
   lateInit: false
   item_group: slime_customizer_zuozhe
   item:
@@ -16530,7 +16530,7 @@ HAIMAN_INGOT:
       amount: 1
     2:
       material_type: slimefun
-      material: HAIMAN
+      material: HAIMAN_HEAD
       amount: 1
     3:
       material_type: slimefun
