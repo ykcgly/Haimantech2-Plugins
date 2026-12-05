@@ -4,6 +4,7 @@ import io.github.thebusybiscuit.slimefun4.api.events.PlayerRightClickEvent;
 import io.github.thebusybiscuit.slimefun4.core.handlers.ItemUseHandler;
 import java.util.Locale;
 import org.bukkit.Location;
+import org.bukkit.Sound;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.InventoryView;
 
@@ -26,13 +27,13 @@ public final class ScriptBehaviors {
     public static ItemUseHandler forName(String script) {
         if (script == null) return null;
         switch (script.toLowerCase(Locale.ROOT)) {
-            case "tiezhen":    return openGui((p, l) -> p.openAnvil(l, true), "铁砧");
-            case "duanzaotai": return openGui((p, l) -> p.openSmithingTable(l, true), "锻造台");
-            case "fumotai":    return openGui((p, l) -> p.openEnchanting(l, true), "附魔台");
-            case "moshi":      return openGui((p, l) -> p.openGrindstone(l, true), "磨石");
-            case "qieshiji":   return openGui((p, l) -> p.openStonecutter(l, true), "切石机");
-            case "zhitutai":   return openGui((p, l) -> p.openCartographyTable(l, true), "制图台");
-            case "zhibuji":    return openGui((p, l) -> p.openLoom(l, true), "织布机");
+            case "tiezhen":    return openGui((p, l) -> p.openAnvil(l, true), "铁砧", Sound.BLOCK_ANVIL_LAND);
+            case "duanzaotai": return openGui((p, l) -> p.openSmithingTable(l, true), "锻造台", Sound.BLOCK_SMITHING_TABLE_USE);
+            case "fumotai":    return openGui((p, l) -> p.openEnchanting(l, true), "附魔台", Sound.BLOCK_ENCHANTMENT_TABLE_USE);
+            case "moshi":      return openGui((p, l) -> p.openGrindstone(l, true), "磨石", Sound.BLOCK_GRINDSTONE_USE);
+            case "qieshiji":   return openGui((p, l) -> p.openStonecutter(l, true), "切石机", Sound.UI_STONECUTTER_TAKE_RESULT);
+            case "zhitutai":   return openGui((p, l) -> p.openCartographyTable(l, true), "制图台", Sound.UI_CARTOGRAPHY_TABLE_TAKE_RESULT);
+            case "zhibuji":    return openGui((p, l) -> p.openLoom(l, true), "织布机", Sound.UI_LOOM_TAKE_RESULT);
             case "seed":        return ScriptBehaviors::seed;
             case "biao":        return ScriptBehaviors::chunkInfo;
             case "zhibiao":     return ScriptBehaviors::vitals;
@@ -42,19 +43,21 @@ public final class ScriptBehaviors {
     }
 
     /** 打开原版 GUI 的通用行为。返回值为 null 表示未能打开（如被阻挡）。 */
-    private static ItemUseHandler openGui(GuiOpener opener, String label) {
+    private static ItemUseHandler openGui(GuiOpener opener, String label, Sound sound) {
         return e -> {
             e.cancel();
             Player p = e.getPlayer();
             try {
                 InventoryView view = opener.open(p, p.getLocation());
                 if (view != null) {
+                    p.playSound(p.getLocation(), sound, 1.0f, 1.0f);
                     p.sendMessage("§a已打开" + label + "界面。");
                 } else {
+                    p.playSound(p.getLocation(), Sound.ENTITY_VILLAGER_NO, 1.0f, 1.0f);
                     p.sendMessage("§c无法打开" + label + "界面。");
                 }
             } catch (Throwable t) {
-                p.sendMessage("§c打开" + label + "界面失败。");
+                p.sendMessage("§c打开" + p + "的" + label + "界面失败。");
             }
         };
     }
