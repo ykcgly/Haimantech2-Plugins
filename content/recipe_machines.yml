@@ -3351,6 +3351,19 @@ HAIMAN_MUSHROOM_MACHINE:
           material_type: mc
           material: SHROOMLIGHT
           amount: 2
+    '11':
+      version: '>= 26.3' 
+      input:
+        1:
+          material_type: mc
+          material: SHELF_MUSHROOM
+          amount: 1
+          noConsume: true
+      output:
+        1:
+          material_type: mc
+          material: SHELF_MUSHROOM
+          amount: 2
   input: [0, 1, 2, 9, 10, 11, 13, 18, 19, 20, 27, 28, 29, 30, 36, 37, 38, 39, 45, 46, 47, 48]
   output: [6, 7, 8, 15, 16, 17, 24, 25, 26, 32, 33, 34, 35, 41, 42, 43, 44, 50, 51, 52, 53]
 HAIMAN_FLOWER_MACHINE:
@@ -3719,6 +3732,20 @@ HAIMAN_FLOWER_MACHINE:
         1:
           material_type: mc
           material: TORCHFLOWER
+          amount: 2
+    "25":
+      version: '>= 26.1' 
+      seconds: 3
+      input:
+        1:
+          material_type: mc
+          material: golden_dandelion
+          amount: 1
+          noConsume: true
+      output:
+        1:
+          material_type: mc
+          material: golden_dandelion
           amount: 2
   input: [0, 1, 2, 9, 10, 11, 13, 18, 19, 20, 27, 28, 29, 30, 36, 37, 38, 39, 45, 46, 47, 48]
   output: [6, 7, 8, 15, 16, 17, 24, 25, 26, 32, 33, 34, 35, 41, 42, 43, 44, 50, 51, 52, 53]
@@ -25682,6 +25709,33 @@ SAPLING_INTEGRATED_MACHINE:
           material: BIRCH_SAPLING
           amount: 1
     '3':
+      version: '>= 26.3'
+      seconds: 1
+      input:
+        1:
+          material_type: mc
+          material: BIRCH_SAPLING
+          amount: 1
+      output:
+        1:
+          material_type: mc
+          material: POPLAR_SAPLING
+          amount: 1
+    "4":
+      version: '>= 26.3'
+      seconds: 1
+      input:
+        1:
+          material_type: mc
+          material: POPLAR_SAPLING
+          amount: 1
+      output:
+        1:
+          material_type: mc
+          material: JUNGLE_SAPLING
+          amount: 1
+    "5":
+      version: '< 26.3'
       seconds: 1
       input:
         1:
@@ -25693,7 +25747,7 @@ SAPLING_INTEGRATED_MACHINE:
           material_type: mc
           material: JUNGLE_SAPLING
           amount: 1
-    '4':
+    '6':
       seconds: 1
       input:
         1:
@@ -25705,7 +25759,7 @@ SAPLING_INTEGRATED_MACHINE:
           material_type: mc
           material: ACACIA_SAPLING
           amount: 1
-    '5':
+    '7':
       seconds: 1
       input:
         1:
@@ -25717,7 +25771,7 @@ SAPLING_INTEGRATED_MACHINE:
           material_type: mc
           material: DARK_OAK_SAPLING
           amount: 1
-    '6':
+    '8':
       seconds: 1
       input:
         1:
@@ -25729,7 +25783,7 @@ SAPLING_INTEGRATED_MACHINE:
           material_type: mc
           material: CHERRY_SAPLING
           amount: 1
-    '7':
+    '9':
       seconds: 1
       input:
         1:
@@ -25741,7 +25795,7 @@ SAPLING_INTEGRATED_MACHINE:
           material_type: mc
           material: MANGROVE_PROPAGULE
           amount: 1
-    '8':
+    '10':
       seconds: 1
       input:
         1:
@@ -25753,7 +25807,7 @@ SAPLING_INTEGRATED_MACHINE:
           material_type: mc
           material: AZALEA
           amount: 1
-    '9':
+    '11':
       seconds: 1
       input:
         1:
@@ -25765,7 +25819,7 @@ SAPLING_INTEGRATED_MACHINE:
           material_type: mc
           material: FLOWERING_AZALEA
           amount: 1
-    '10':
+    '12':
       seconds: 1
       input:
         1:
@@ -42607,6 +42661,19 @@ HAIMAN_DUJINTAI:
         1:
           material_type: mc
           material: BELL
+          amount: 1
+    "8":
+      version: '>= 26.1'
+      seconds: 3
+      input:
+        1:
+          material_type: mc
+          material: DANDELION
+          amount: 1
+      output:
+        1:
+          material_type: mc
+          material: GOLDEN_DANDELION
           amount: 1
   input: [0, 1, 2, 9, 10, 11, 13, 18, 19, 20, 27, 28, 29, 30, 36, 37, 38, 39, 45, 46, 47, 48]
   output: [6, 7, 8, 15, 16, 17, 24, 25, 26, 32, 33, 34, 35, 41, 42, 43, 44, 50, 51, 52, 53]
